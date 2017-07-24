@@ -17,3 +17,5 @@ Welcome to the es6tutorial wiki!
 ### [Generator 函数的语法](https://github.com/liuyanhongwl/es6tutorial/blob/gh-pages/docs/generator.md)
 
 - Generator 函数总是返回一个遍历器，ES6 规定这个遍历器是 Generator 函数的实例，也继承了 Generator 函数的prototype对象上的方法。
+- 但是，如果把g当作普通的构造函数，并不会生效，因为g返回的总是遍历器对象，而不是this对象。
+
