@@ -14,6 +14,6 @@ Welcome to the es6tutorial wiki!
 - 实际上，任何数据结构只要有 Iterator 接口，就可以被yield*遍历。
 
 
-### [Generator 函数的语法]()
+### [Generator 函数的语法](https://github.com/liuyanhongwl/es6tutorial/blob/gh-pages/docs/generator.md)
 
 - Generator 函数总是返回一个遍历器，ES6 规定这个遍历器是 Generator 函数的实例，也继承了 Generator 函数的prototype对象上的方法。
