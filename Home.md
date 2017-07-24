@@ -11,3 +11,4 @@ Welcome to the es6tutorial wiki!
 - 对象的扩展运算符（`注意是{...}`）用于取出参数对象的所有可遍历属性，拷贝到当前对象之中。
 
 - 除了for...of循环以外，扩展运算符（[...]）、解构赋值（[x,y]）和Array.from方法内部调用的，都是遍历器接口。这意味着，它们都可以将 Generator 函数返回的 Iterator 对象，作为参数。
+- 实际上，任何数据结构只要有 Iterator 接口，就可以被yield*遍历。
