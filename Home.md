@@ -41,7 +41,7 @@ f.c // 3
 `但是上面的情况，会不会影响生成器返回的其他遍历器对象？`
 
 
-### [Class 的继承]()
+### [Class 的继承](https://github.com/liuyanhongwl/es6tutorial/blob/gh-pages/docs/class-extends.md)
 
 super这个关键字，既可以当作函数使用，也可以当作对象使用。
 - super作为函数调用时，代表父类的构造函数。
