@@ -66,3 +66,8 @@ Object.setPrototypeOf(B, A);
 
 const b = new B();
 ```
+
+extends关键字后面可以跟多种类型的值。
+- 其他类
+- 函数
+- 原生构造函数
